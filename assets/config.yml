@@ -294,12 +294,12 @@ services:
   - name: 'IA'
     icon: 'fas fa-robot'
     items:
-      - name: 'Open WebUI'
-        logo: '/assets/images/open-webui.svg'
-        subtitle: 'Self-hosted UI for AI models'
-        tag: 'chat'
-        keywords: 'ai chat'
-        url: 'http://192.168.1.101:3000/'
+      #- name: 'Open WebUI'
+      #  logo: '/assets/images/open-webui.svg'
+      #  subtitle: 'Self-hosted UI for AI models'
+      #  tag: 'chat'
+      #  keywords: 'ai chat'
+      #  url: 'http://192.168.1.101:3000/'
 
       - name: 'Chat GPT'
         logo: '/assets/images/chatgpt.svg'
