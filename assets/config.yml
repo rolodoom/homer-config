@@ -255,6 +255,12 @@ services:
         tag: 'media'
         url: 'http://192.168.1.101:8096/'
 
+      - name: 'Navidrome'
+        logo: 'assets/images/navidrome.svg'
+        subtitle: 'Servidor personal de música'
+        tag: 'media'
+        url: 'http://192.168.1.101:4533/'
+
       - name: 'Radarr'
         logo: 'assets/images/radarr.svg'
         subtitle: 'Descarga de películas'
