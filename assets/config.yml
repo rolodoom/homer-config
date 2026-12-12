@@ -244,7 +244,7 @@ services:
     icon: "fa-solid fa-photo-film"
     items:
       - name: "BookOrbit"
-        logo: "assets/images/bookorbit.svg"
+        logo: "assets/images/bookorbit.png"
         subtitle: "Catálogo de libros digitales"
         tag: "ebooks"
         url: "http://192.168.1.101:3000/"
